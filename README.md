@@ -195,11 +195,11 @@ Backend module ownership follows the five-member responsibility split. Shared in
 
 | Member | Student | Backend scope |
 | --- | --- | --- |
-| **1 — Kodikara** | R S D P Kodikara · `244107G` | Authentication, visitor/customer journeys, profiles, media, event briefs/drafts/inquiries, saved items and consent/verification |
-| **2 — Pabara** | K J T M Pabara · `244148G` | Artist and talent management, gig listings, packages, portfolio and availability |
-| **3 — Disanayaka** | P D P Disanayaka · `244049E` | Renter storefronts, equipment/venue listings, specifications and inventory |
-| **4 — Hesitha** | M W N Hesitha · `244076H` | Booking pipeline, real-time chat, quotations, payments and settlement |
-| **5 — Hettiarachchi** | D J S Hettiarachchi · `244077L` | Administration, verification, support, analytics and the central AI service |
+| **1 Kodikara** | R S D P Kodikara · `244107G` | Authentication, visitor/customer journeys, profiles, media, event briefs/drafts/inquiries, saved items and consent/verification |
+| **2 Pabara** | K J T M Pabara · `244148G` | Artist and talent management, gig listings, packages, portfolio and availability |
+| **3 Disanayaka** | P D P Disanayaka · `244049E` | Renter storefronts, equipment/venue listings, specifications and inventory |
+| **4 Hesitha** | M W N Hesitha · `244076H` | Booking pipeline, real-time chat, quotations, payments and settlement |
+| **5 Hettiarachchi** | D J S Hettiarachchi · `244077L` | Administration, verification, support, analytics and the central AI service |
 
 Student details follow the [frontend project documentation](https://github.com/fusion5-labs/fusion5-frontend-stagelink). Module ownership describes responsibilities, not historical authorship of every file.
 
