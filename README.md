@@ -138,7 +138,7 @@ flowchart TD
         <sub><b>Ravindu Saranga</b></sub>
       </a>
       <br/>
-      <img src="https://img.shields.io/badge/%20Lead-Core%20Arch-7c3aed?style=flat-square" alt="Lead"/>
+      <!-- <img src="https://img.shields.io/badge/%20Lead-Core%20Arch-7c3aed?style=flat-square" alt="Lead"/> -->
       <br/>
       <small>Accounts, Customer Journeys & Shared Integration</small>
     </td>
@@ -149,7 +149,7 @@ flowchart TD
         <sub><b>Nesandu Hesitha</b></sub>
       </a>
       <br/>
-      <img src="https://img.shields.io/badge/⚡%20Pipeline-Negotiation-2563eb?style=flat-square" alt="Pipeline"/>
+      <!-- <img src="https://img.shields.io/badge/⚡%20Pipeline-Negotiation-2563eb?style=flat-square" alt="Pipeline"/> -->
       <br/>
       <small>Bookings, Real-Time Chat, Payments & Settlement</small>
     </td>
@@ -160,7 +160,7 @@ flowchart TD
         <sub><b>Manuri Pabara</b></sub>
       </a>
       <br/>
-      <img src="https://img.shields.io/badge/%20Artist-Ecosystem-059669?style=flat-square" alt="Artist"/>
+      <!-- <img src="https://img.shields.io/badge/%20Artist-Ecosystem-059669?style=flat-square" alt="Artist"/> -->
       <br/>
       <small>Artist Catalog, Packages, Portfolio & Availability</small>
     </td>
@@ -171,7 +171,7 @@ flowchart TD
         <sub><b>Dinuka</b></sub>
       </a>
       <br/>
-      <img src="https://img.shields.io/badge/%20Customer-Rentals-d97706?style=flat-square" alt="Customer"/>
+      <!-- <img src="https://img.shields.io/badge/%20Customer-Rentals-d97706?style=flat-square" alt="Customer"/> -->
       <br/>
       <small>Rental Listings, Equipment Inventory & Fulfillment</small>
     </td>
@@ -182,7 +182,7 @@ flowchart TD
         <sub><b>Jhone Shamintha</b></sub>
       </a>
       <br/>
-      <img src="https://img.shields.io/badge/%20Finance-Governance-dc2626?style=flat-square" alt="Finance"/>
+      <!-- <img src="https://img.shields.io/badge/%20Finance-Governance-dc2626?style=flat-square" alt="Finance"/> -->
       <br/>
       <small>Administration, Support, Verification & AI</small>
     </td>
@@ -199,7 +199,7 @@ Backend module ownership follows the five-member responsibility split. Shared in
 | **2 Pabara** | K J T M Pabara · `244148G` | Artist and talent management, gig listings, packages, portfolio and availability |
 | **3 Disanayaka** | P D P Disanayaka · `244049E` | Renter storefronts, equipment/venue listings, specifications and inventory |
 | **4 Hesitha** | M W N Hesitha · `244076H` | Booking pipeline, real-time chat, quotations, payments and settlement |
-| **5 Hettiarachchi** | D J S Hettiarachchi · `244077L` | Administration, verification, support, analytics and the central AI service |
+| **5 Shamintha** | D J S Hettiarachchi · `244077L` | Administration, verification, support, analytics and the central AI service |
 
 Student details follow the [frontend project documentation](https://github.com/fusion5-labs/fusion5-frontend-stagelink). Module ownership describes responsibilities, not historical authorship of every file.
 
