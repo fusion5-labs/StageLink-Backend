@@ -14,11 +14,18 @@ import { makeAuthController } from './auth/controller.js';
 import { makeProfileControllers } from './profiles/controller.js';
 import { makeMediaControllers } from './media/controller.js';
 import { DiscoveryIntentController } from './catalog/discovery-intent.js';
+import { makeGigControllers } from './catalog/gigs.js';
+import { makeRentalControllers } from './catalog/rentals.js';
+import { makeInventoryController } from './catalog/inventory.js';
+import { makeRentalGalleryControllers } from './catalog/rental-gallery.js';
 import { makePublicFeedController } from './catalog/public-feed.js';
 import { makeEventBriefController } from './events/briefs.js';
 import { makeSavedItemsController } from './catalog/saved-items.js';
 import { makeDraftsController } from './events/drafts.js';
 import { makeInquiriesController } from './events/inquiries.js';
+import { makeAvailabilityControllers } from './availability/calendars.js';
+import { makeDamageClaimsController } from './bookings/damage-claims.js';
+import { makeInspectionsController } from './bookings/inspections.js';
 import { MediaStore } from '../../shared/media-store.js';
 import { PublicError } from './auth/errors.js';
 
@@ -75,7 +82,7 @@ export async function createApp(config: Config, dependencies: Resources = resour
   }
   const auth = new AuthService(config, dependencies);
   const mediaStore = new MediaStore(config);
-  @Module({ controllers: [HealthController, makeAuthController(auth), makeSmsContactsController(auth), ...makeProfileControllers(auth), ...makeMediaControllers(auth, mediaStore), DiscoveryIntentController, makePublicFeedController(dependencies.db), makeEventBriefController(auth), makeSavedItemsController(auth), makeDraftsController(auth), makeInquiriesController(auth)] })
+  @Module({ controllers: [HealthController, makeAuthController(auth), makeSmsContactsController(auth), ...makeProfileControllers(auth), ...makeMediaControllers(auth, mediaStore), ...makeGigControllers(auth), DiscoveryIntentController, ...makeRentalControllers(auth), makeInventoryController(auth), ...makeRentalGalleryControllers(auth), makePublicFeedController(dependencies.db), makeEventBriefController(auth), makeSavedItemsController(auth), makeDraftsController(auth), makeInquiriesController(auth), ...makeAvailabilityControllers(auth), makeInspectionsController(auth), makeDamageClaimsController(auth)] })
   class AppModule {
     async onApplicationShutdown() { mediaStore.close(); await closeResources(dependencies); }
   }
